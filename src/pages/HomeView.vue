@@ -1,5 +1,6 @@
 <script>
 import BaseModal from '../components/BaseModal.vue';
+import { getAlgo } from '../services/ejemploService';
 export default {
     components: {
         BaseModal,
@@ -16,6 +17,11 @@ export default {
         closeModal(){
             this.isModalOpen = false;
         },
+
+        async getAlgo(){
+            const data = await getAlgo();
+            console.log(data);
+        }
     }
 }
 </script>
